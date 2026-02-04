@@ -26,3 +26,7 @@ frontends/**/static/
 frontends/**/.storybook-static/
 frontends/**/package-lock.json
 frontends/**/.mypy_cache/
+
+# Local demo files
+dummy.db
+vanna.log
